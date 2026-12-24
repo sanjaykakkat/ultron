@@ -1,3 +1,14 @@
+body {
+  background: linear-gradient(
+  135deg,
+  #0d0f12 0%,     /* Deep obsidian shadow */
+  #2b3038 45%,    /* Dark titanium armor */
+  #565e6b 65%,    /* Brushed steel highlight */
+  #1a1d24 85%,    /* Armor crevice */
+  #d91e2a 100%    /* Ultron's glowing crimson core */
+);
+}
+
 .logo {
   display: flex;
   align-items: center;
