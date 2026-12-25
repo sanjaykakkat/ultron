@@ -45,4 +45,15 @@ body {
   #141618 100%
 );
   box-shadow: 0px 0px 5px 5px #00FFFF;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ultron-logo3 {
+  width:40px;
+  height:40px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffffff 15%, #00ffff 100%);
 }
