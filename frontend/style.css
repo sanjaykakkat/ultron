@@ -1,3 +1,5 @@
+@import url('https://googleapis.com');
+
 body {
   background: black;
 }
@@ -7,10 +9,11 @@ body {
 }
 
 .ultron-text {
-  font-family: sans-serif;
+  font-family: 'Orbitron', sans-serif;
   font-weight: 600;
   color: white;
   text-align: center;
+  margin-bottom: 20px;
 }
 
 .logo {
