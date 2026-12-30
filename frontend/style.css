@@ -5,7 +5,17 @@ body {
 }
 
 .header {
-  background: grey;
+  background: linear-gradient(
+    135deg,
+    #1c1e22 0%,
+    #3a3f47 25%,
+    #23262b 50%,
+    #484f59 75%,
+    #181a1d 100%
+  );
+  border-bottom: 1px solid #5c6470; /* Crisp metallic edge */
+  box-shadow: 0 4px 15px rgba(0, 240, 255, 0.15);
+  
   text-align: center;
   padding-top: 20px;
   padding-bottom: 20px;
