@@ -96,8 +96,9 @@ body {
   bottom:0;
 
   box-sizing: border-box;
-  height: 5%;
+  height: 7%;
   width: 100%;
   position: fixed;
+  font-size: 15px;
 }
   
