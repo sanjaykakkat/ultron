@@ -89,4 +89,10 @@ body {
     inset 0 0 10px 8px #00ffff,  /* Bright cyan inner glow */
     inset 0 0 26px 9px #ffffff;
 }
+
+.chat{
+  border: none;
+  position: fixed;
+  bottom:0;
+}
   
