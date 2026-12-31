@@ -102,5 +102,14 @@ body {
   font-size: 15px;
   font-family: 'Orbitron', sans-serif;
   font-weight: 300;
+  border-radius: 34px;
+  background: linear-gradient(
+    135deg,
+    #1c1e22 0%,
+    #3a3f47 25%,
+    #23262b 50%,
+    #484f59 75%,
+    #181a1d 100%
+  );
 }
   
